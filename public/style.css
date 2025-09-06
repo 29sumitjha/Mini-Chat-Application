@@ -1,0 +1,46 @@
+body{
+    margin-left : 20px;
+    background-color: rgb(192, 190, 190);
+}
+.chat{
+    background-color: aliceblue;
+    padding:20px;
+    border-radius: 16px;
+    display:inline-block;
+}
+
+.msg{
+    background-color: dodgerblue;
+    color:white;
+    padding: 5px 15px;
+    border-radius: 16px;
+}
+
+.btn{
+    background-color: bisque;
+    border-radius: 8px;
+}
+.btn:hover{
+    background-color:#fdd29f;
+    transform: scale(1.1);
+    box-shadow: 1px 1px 3px red;
+}
+
+/* edit */
+.edit{
+    background-color:khaki;
+    border-radius: 5px;
+}
+.edit:hover{
+    background-color: rgb(215, 202, 84);
+    transform: scale(1.06);
+}
+
+/*Delete*/
+.delete{
+    background-color: rgb(236, 61, 61);
+    border-radius: 5px;
+}
+.delete:hover{
+    background-color: rgb(225, 9, 9) ;
+}

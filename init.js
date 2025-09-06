@@ -1,0 +1,51 @@
+const mongoose = require('mongoose');
+const Chat= require("./models/chat.js");
+
+
+main()
+.then(()=>{
+    console.log("connection successful")
+})
+.catch(err => console.log(err));
+
+async function main() {
+  await mongoose.connect('mongodb://127.0.0.1:27017/whatsapp');
+};
+
+
+//creating chats 
+let allchats =[
+    {
+        from : "neha",
+        to : "priya",
+        msg : "send me your exam sheets",
+        created_at : new Date() //creates random new dates & times based on UTC
+    },
+    {
+        from : "rahul",
+        to : "prem",
+        msg : "teach me JS callbacks",
+        created_at : new Date()
+    },
+    {
+        from : "amit",
+        to : "sumit",
+        msg : "all the best!!",
+        created_at : new Date()
+    },
+    {
+        from : "raveena",
+        to : "ajay",
+        msg : "bring some fruits tonight",
+        created_at : new Date()
+    },
+    {
+        from : "karan",
+        to : "raj",
+        msg : "hello",
+        created_at : new Date()
+    },
+    
+];
+
+Chat.insertMany(allchats);
